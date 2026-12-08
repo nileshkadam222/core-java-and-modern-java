@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="be860e24-aa32-4890-aad9-878da51fc023" name="Changes" comment="Create java25 Animal and Demo classes">
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 21/src/RecordPatternMatching.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 21/src/SequenceCollection.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 21/src/StringTemplateExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 21/src/Threads/MultipleVirtualThread.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 21/src/Threads/PlatformThread.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 21/src/Threads/VirtualThread.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 21/src/UnnameVarName.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 8 Coding Example/BiLambdaOperations.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 8 Coding Example/ConsumerChain.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 8 Coding Example/ConsumerFunction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 8 Coding Example/ConvertArrayListToArray.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 8 Coding Example/FilterApi.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 8 Coding Example/ForEachApi.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 8 Coding Example/FunctionChaining.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 8 Coding Example/LambdaExpresinMixed.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 8 Coding Example/LambdaExpressionWithThread.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 8 Coding Example/LambdaWithCollection.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 8 Coding Example/LambdaxpressioWithCampator.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 8 Coding Example/PredicateaAndFunction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 8 Coding Example/SortingStringArray.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 8 Coding Example/StaticMethodsInIntraface.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 8 Coding Example/StreamsWithStringArray.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java 8 Coding Example/SupplyLambdFunction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java25/Animal.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/java25/Demo.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;nileshkadam222&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/nileshkadam222/Java.git&quot;,
+    &quot;accountId&quot;: &quot;b639ca62-ed53-4985-bb68-cc4c06778874&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0658172418702152" />
+      <entry key="MS500" value="2.0113756679847565" />
+      <entry key="S2" value="4.131436267203634" />
+      <entry key="S5" value="7.4171686931793825" />
+      <entry key="S10" value="10.138723095687618" />
+      <entry key="S30" value="13.132769585270372" />
+      <entry key="S60" value="15.995009101407518" />
+      <entry key="M2" value="25.48963698860002" />
+      <entry key="M5" value="48.43957350077686" />
+      <entry key="M10" value="65.60291749435817" />
+      <entry key="M15" value="73.462374569678" />
+      <entry key="M30" value="82.8086148706428" />
+      <entry key="H1" value="88.14753132329308" />
+      <entry key="H2" value="91.005925256965" />
+      <entry key="H4" value="92.4855204090137" />
+      <entry key="D1" value="93.74512199132295" />
+      <entry key="W1" value="93.96352793544253" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9683262275298589" />
+      <entry key="MS500" value="1.9754856381907726" />
+      <entry key="S2" value="4.111970181805771" />
+      <entry key="S5" value="7.401765411984195" />
+      <entry key="S10" value="10.1275434485568" />
+      <entry key="S30" value="13.12771239735383" />
+      <entry key="S60" value="15.991967323618907" />
+      <entry key="M2" value="25.48726771346958" />
+      <entry key="M5" value="48.4374568775464" />
+      <entry key="M10" value="65.60125099150804" />
+      <entry key="M15" value="73.46104934747873" />
+      <entry key="M30" value="82.80781464328598" />
+      <entry key="H1" value="88.14708961943961" />
+      <entry key="H2" value="91.00569295323791" />
+      <entry key="H4" value="92.48540125127474" />
+      <entry key="D1" value="93.74510170153022" />
+      <entry key="W1" value="93.96352502619668" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="3ASXGaCVqm31Lbx4O0azIgQhdag" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.StringTemplate.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "E:/Java",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "preferences.sourceCode.JAVA"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="StringTemplate" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="StringTemplate" />
+      <module name="Java" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.StringTemplate" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="be860e24-aa32-4890-aad9-878da51fc023" name="Changes" comment="" />
+      <created>1772586851297</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1772586851297</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Create java25 Animal and Demo classes">
+      <option name="closed" value="true" />
+      <created>1796694640264</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796694640266</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="&#10;Create java25 Animal and Demo classes" />
+    <MESSAGE value="Create java25 Animal and Demo classes" />
+    <option name="LAST_COMMIT_MESSAGE" value="Create java25 Animal and Demo classes" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
