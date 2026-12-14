@@ -1,5 +1,5 @@
 private void task(){
-    System.out.println(STR."Start task : \{Thread.currentThread()}");
+    System.out.println("Start task :" + Thread.currentThread());
 }
 void main() throws InterruptedException {
     Thread virtualThread = Thread.ofVirtual().unstarted(this::task);

@@ -4,13 +4,13 @@ import java.util.List;
 import java.util.stream.IntStream;
 
 private void task() {
-    System.out.println(STR."Start task : \{Thread.currentThread()}");
+    System.out.println("Start task : " + Thread.currentThread());
     try {
         Thread.sleep(10000);
     } catch (InterruptedException e) {
         throw new RuntimeException(e);
     }
-    System.out.println(STR."end task : \{Thread.currentThread()}");
+    System.out.println("end task : " + Thread.currentThread());
 }
 void main() throws InterruptedException {
     int noOfThread = 5000;
