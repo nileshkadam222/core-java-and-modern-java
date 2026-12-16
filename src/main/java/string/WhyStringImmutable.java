@@ -9,5 +9,7 @@ public class WhyStringImmutable {
 
         System.out.println("S1 : "+ s1);
         System.out.println("s2: "+s2);
+
+        System.out.println(s1== s2);
     }
 }
