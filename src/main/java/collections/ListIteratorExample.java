@@ -9,7 +9,7 @@ public class ListIteratorExample {
         l.add(4);
         l.add(3);
 
-        Set<String> set = new HashSet();
+        Set<String> set = new LinkedHashSet<>();
 
         System.out.println("Linkedlist : " +  l);
 
